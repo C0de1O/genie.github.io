@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Quiz Biblique — Génies du Seigneur</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav class="nav solid" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><div class="nav-logo-mark">G</div>Génies<span> du Seigneur</span></a>
+    <div class="nav-links">
+      <a href="index.html">Accueil</a><a href="evenements.html">Évènements</a>
+      <a href="quiz.html" class="active">Quiz Biblique</a>
+      <a href="bibliotheque.html">Bibliothèque</a><a href="equipe.html">Équipe</a><a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <a href="don.html" class="nav-cta">Faire un don</a>
+      <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="nav-drawer" id="nav-drawer">
+  <a href="index.html">Accueil</a><a href="evenements.html">Évènements</a><a href="quiz.html">Quiz Biblique</a>
+  <a href="bibliotheque.html">Bibliothèque</a><a href="equipe.html">Équipe</a><a href="contact.html">Contact</a><a href="don.html">Faire un don</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('11.jpg')"></div>
+  <div class="page-hero-grad"></div>
+  <div class="container page-hero-content">
+    <div class="page-breadcrumb"><a href="index.html">Accueil</a><span class="sep">/</span><span>Quiz Biblique</span></div>
+    <h1>Quiz Biblique</h1>
+    <p>Testez vos connaissances de la Parole de Dieu. 4 niveaux de difficulté, des centaines de questions.</p>
+  </div>
+</section>
+
+<!-- QUIZ SECTION -->
+<section class="section">
+  <div class="container">
+
+    <!-- Level cards -->
+    <div class="section-header" data-anim>
+      <span class="section-eyebrow">Choisissez votre niveau</span>
+      <h2 class="section-title">Commencez le Quiz</h2>
+    </div>
+
+    <div class="card-grid--4" style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:48px" data-anim>
+      <div class="act-card diff-card" data-diff="facile" style="cursor:pointer;border-color:var(--c-green)">
+        <div class="act-icon"><i class="fas fa-seedling"></i></div>
+        <h3>Facile</h3>
+        <p>Idéal pour découvrir. Questions accessibles sur les fondamentaux bibliques.</p>
+      </div>
+      <div class="act-card diff-card" data-diff="intermediaire">
+        <div class="act-icon"><i class="fas fa-fire-flame-curved"></i></div>
+        <h3>Intermédiaire</h3>
+        <p>Pour les connaisseurs. Questions plus précises sur les textes et personnages.</p>
+      </div>
+      <div class="act-card diff-card" data-diff="difficile">
+        <div class="act-icon"><i class="fas fa-crown"></i></div>
+        <h3>Difficile</h3>
+        <p>Pour les experts. Questions approfondies sur les détails de l'Écriture.</p>
+      </div>
+      <div class="act-card diff-card" data-diff="chrono">
+        <div class="act-icon"><i class="fas fa-stopwatch"></i></div>
+        <h3>Chrono</h3>
+        <p>60 secondes ! Répondez le plus vite possible. Testez vos réflexes bibliques.</p>
+      </div>
+    </div>
+
+    <!-- Quiz card -->
+    <div class="quiz-wrap" data-anim>
+      <div class="quiz-card">
+
+        <div id="quiz-timer-label" class="quiz-timer-label"><i class="fas fa-stopwatch"></i> <span id="quiz-timer-count">60</span>s restantes</div>
+        <div class="quiz-timer-bar" id="quiz-timer-bar"><div class="quiz-timer-fill" id="quiz-timer-fill" style="width:100%"></div></div>
+
+        <div class="quiz-top">
+          <span class="quiz-prog" id="quiz-prog">Question 1 / 10</span>
+          <span class="quiz-score-badge" id="quiz-score">Score : 0</span>
+        </div>
+        <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="quiz-prog-fill" style="width:10%"></div></div>
+
+        <div class="quiz-q" id="quiz-q">Chargement de la question…</div>
+        <div class="quiz-opts" id="quiz-opts"></div>
+        <button class="quiz-next" id="quiz-next">Question suivante <i class="fas fa-arrow-right"></i></button>
+
+      </div>
+
+      <p style="text-align:center;margin-top:20px;font-size:.85rem;color:var(--c-ink4)">
+        <i class="fas fa-info-circle" style="color:var(--c-green)"></i>
+        Obtenez <strong>8/10</strong> ou plus pour débloquer le Jeu d'Identification !
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="footer-logo"><div class="footer-logo-mark">G</div>Génies<span> du Seigneur</span></div><p class="footer-about">Une équipe née en 2016 par la grâce divine, à Togoudo, Bénin.</p><div class="footer-socials"><a href="#" class="footer-social"><i class="fab fa-twitter"></i></a><a href="#" class="footer-social"><i class="fab fa-instagram"></i></a><a href="https://wa.me/2290161696000" class="footer-social"><i class="fab fa-whatsapp"></i></a></div></div>
+      <div class="footer-col"><h4>Navigation</h4><div class="footer-links"><a href="index.html">Accueil</a><a href="evenements.html">Évènements</a><a href="bibliotheque.html">Bibliothèque</a><a href="equipe.html">Équipe</a></div></div>
+      <div class="footer-col"><h4>Jeux</h4><div class="footer-links"><a href="quiz.html">Quiz Facile</a><a href="quiz.html">Quiz Intermédiaire</a><a href="quiz.html">Quiz Difficile</a><a href="quiz.html">Contre-la-montre</a></div></div>
+      <div class="footer-col"><h4>Contact</h4><div class="footer-links"><a href="contact.html">Nous écrire</a><a href="don.html">Faire un don</a><a href="https://wa.me/2290161696000">WhatsApp</a></div></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2016–2025 Génies du Seigneur de Togoudo.</p>
+      <p class="footer-verse">« Notre capacité vient de Dieu » — 2 Corinthiens 3:5</p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/2290161696000" class="wa-fab" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<button class="back-top" id="back-top"><i class="fas fa-chevron-up"></i></button>
+
+<script src="app.js"></script>
+<script>
+const QUESTIONS = {
+  facile:[
+    {q:"Qui a construit l'arche selon les instructions de Dieu ?",o:["Moïse","Abraham","Noé","David"],a:2},
+    {q:"Quel est le premier livre de la Bible ?",o:["Exode","Psaumes","Genèse","Lévitique"],a:2},
+    {q:"Qui a vaincu le géant Goliath ?",o:["Saül","Jonathan","Samuel","David"],a:3},
+    {q:"Combien de disciples Jésus avait-il ?",o:["10","12","15","7"],a:1},
+    {q:"Quel est le dernier livre du Nouveau Testament ?",o:["Apocalypse","Jean","Actes","Romains"],a:0},
+    {q:"Qui a reçu les Dix Commandements de Dieu ?",o:["Abraham","Moïse","Josué","Salomon"],a:1},
+    {q:"Quelle ville est le lieu de naissance de Jésus ?",o:["Nazareth","Jérusalem","Bethléem","Jéricho"],a:2},
+    {q:"Qui était le père de Salomon ?",o:["Saül","David","Samuel","Jacob"],a:1},
+    {q:"Quel animal a parlé à Balaam ?",o:["Un lion","Un serpent","Un âne","Un corbeau"],a:2},
+    {q:"Qui a été jeté dans la fosse aux lions ?",o:["Daniel","Jérémie","Ézéchiel","Isaïe"],a:0}
+  ],
+  intermediaire:[
+    {q:"Quel prophète a été avalé par un grand poisson ?",o:["Élie","Jonas","Ésaïe","Jérémie"],a:1},
+    {q:"Combien de plaies Dieu a-t-il envoyées sur l'Égypte ?",o:["7","10","12","14"],a:1},
+    {q:"Qui était le frère de Moïse ?",o:["Aaron","Joshua","Caleb","Lot"],a:0},
+    {q:"Quel roi a construit le premier temple à Jérusalem ?",o:["David","Salomon","Saül","Roboam"],a:1},
+    {q:"Quel apôtre a renié Jésus trois fois ?",o:["Jean","Jacques","Pierre","André"],a:2},
+    {q:"Qui était le père de la foi selon le Nouveau Testament ?",o:["Moïse","David","Abraham","Isaac"],a:2},
+    {q:"Combien d'années les Israélites ont-ils erré dans le désert ?",o:["20","30","40","50"],a:2},
+    {q:"Qui a écrit la plupart des Psaumes ?",o:["Salomon","David","Moïse","Asaph"],a:1},
+    {q:"Quel était le métier de Paul avant sa conversion ?",o:["Pêcheur","Charpentier","Pharisien","Collecteur"],a:2},
+    {q:"Quel livre raconte l'histoire d'Esther ?",o:["Ruth","Esther","Judith","Déborah"],a:1}
+  ],
+  difficile:[
+    {q:"Qui était le père de Mathusalem ?",o:["Noé","Hénoc","Seth","Lamech"],a:1},
+    {q:"Quel prophète a vu la vision de la vallée des ossements desséchés ?",o:["Ézéchiel","Daniel","Jérémie","Osée"],a:0},
+    {q:"Combien de juges sont mentionnés dans le livre des Juges ?",o:["10","12","15","20"],a:2},
+    {q:"Quel était le nom original de l'apôtre Paul ?",o:["Simon","Saul","Barnabas","Silas"],a:1},
+    {q:"Qui a écrit le livre de l'Apocalypse ?",o:["Pierre","Paul","Jean","Jacques"],a:2},
+    {q:"Quel roi babylonien a détruit le premier temple ?",o:["Nabuchodonosor","Cyrus","Darius","Belshatsar"],a:0},
+    {q:"Quel prophète a été appelé alors qu'il était encore enfant ?",o:["Jérémie","Samuel","Daniel","Élisée"],a:1},
+    {q:"Qui était la femme de Moïse ?",o:["Myriam","Séphora","Ruth","Débora"],a:1},
+    {q:"Quel livre de l'AT ne mentionne jamais explicitement le nom de Dieu ?",o:["Job","Esther","Ecclésiaste","Cantique"],a:1},
+    {q:"Combien de livres composent le Pentateuque ?",o:["3","4","5","6"],a:2}
+  ],
+  chrono:[
+    {q:"Qui a trahi Jésus pour 30 pièces d'argent ?",o:["Pierre","Jean","Judas","Thomas"],a:2},
+    {q:"Quel est le plus court verset de la Bible ?",o:["Jésus pleura","Dieu est amour","Priez sans cesse","Réjouissez-vous"],a:0},
+    {q:"Combien Jésus a-t-il nourri de personnes avec 5 pains et 2 poissons ?",o:["1000","4000","5000","10000"],a:2},
+    {q:"Qui a demandé la tête de Jean-Baptiste ?",o:["Hérodiade","Salomé","Marie-Madeleine","Marthe"],a:1},
+    {q:"Quel apôtre est le 'disciple que Jésus aimait' ?",o:["Pierre","Jean","Jacques","André"],a:1},
+    {q:"Qui a été le premier martyr chrétien ?",o:["Paul","Pierre","Étienne","Jacques"],a:2},
+    {q:"Combien de livres contient le Nouveau Testament ?",o:["22","27","39","66"],a:1},
+    {q:"Quel roi a demandé la sagesse à Dieu ?",o:["David","Salomon","Saül","Ézéchias"],a:1},
+    {q:"Qui a écrit le plus de livres du NT ?",o:["Jean","Pierre","Paul","Luc"],a:2},
+    {q:"Quel était le métier de Pierre avant d'être apôtre ?",o:["Charpentier","Pêcheur","Berger","Potier"],a:1}
+  ]
+};
+
+const IDENT = [
+  {type:"Lieu",answer:"Bethléem",hints:["Ville de naissance de Jésus","Située en Judée","Signifie 'Maison du pain'","Mentionnée dans le livre de Ruth"]},
+  {type:"Personne",answer:"Moïse",hints:["A conduit les Israélites hors d'Égypte","A reçu les Dix Commandements","Son nom signifie 'Tiré des eaux'","A vécu 120 ans"]},
+  {type:"Objet",answer:"Arche de l'Alliance",hints:["Contenait les tables de la Loi","Fabriquée en bois d'acacia","Transportée par les Lévites","Placée dans le Saint des Saints"]},
+];
+
+let st = {diff:'facile', idx:0, score:0, good:[], timer:null, timeLeft:60};
+
+function initQuiz(diff){
+  clearInterval(st.timer);
+  st = {diff, idx:0, score:0, good:[], timer:null, timeLeft:60};
+  document.querySelectorAll('.diff-card').forEach(c=>{
+    c.style.borderColor = c.dataset.diff===diff ? 'var(--c-green)' : 'var(--c-border)';
+    c.querySelector('.act-icon').style.background = c.dataset.diff===diff ? 'var(--c-green)' : '';
+    c.querySelector('.act-icon i').style.color = c.dataset.diff===diff ? 'white' : '';
+  });
+  const isChrono = diff==='chrono';
+  document.getElementById('quiz-timer-label').style.display = isChrono?'block':'none';
+  document.getElementById('quiz-timer-bar').style.display = isChrono?'block':'none';
+  if(isChrono) startTimer();
+  renderQ();
+}
+
+function startTimer(){
+  st.timeLeft=60; updateTimer();
+  st.timer = setInterval(()=>{ st.timeLeft--; updateTimer(); if(st.timeLeft<=0){clearInterval(st.timer);showResults();}},1000);
+}
+function updateTimer(){
+  document.getElementById('quiz-timer-count').textContent = st.timeLeft;
+  document.getElementById('quiz-timer-fill').style.width = (st.timeLeft/60*100)+'%';
+}
+
+function renderQ(){
+  const qs = QUESTIONS[st.diff];
+  if(st.idx>=qs.length){showResults();return;}
+  const q = qs[st.idx];
+  document.getElementById('quiz-prog').textContent = `Question ${st.idx+1} / ${qs.length}`;
+  document.getElementById('quiz-score').textContent = `Score : ${st.score}`;
+  document.getElementById('quiz-prog-fill').style.width = ((st.idx+1)/qs.length*100)+'%';
+  document.getElementById('quiz-q').textContent = q.q;
+  document.getElementById('quiz-next').style.display='none';
+  const optsEl = document.getElementById('quiz-opts');
+  optsEl.innerHTML='';
+  q.o.forEach((opt,i)=>{
+    const btn=document.createElement('button');
+    btn.className='quiz-opt'; btn.textContent=opt;
+    btn.addEventListener('click',()=>answer(i));
+    optsEl.appendChild(btn);
+  });
+}
+
+function answer(idx){
+  const q = QUESTIONS[st.diff][st.idx];
+  document.querySelectorAll('.quiz-opt').forEach(b=>b.disabled=true);
+  document.querySelectorAll('.quiz-opt')[q.a].classList.add('correct');
+  if(idx===q.a){st.score++;st.good.push(st.idx);}
+  else document.querySelectorAll('.quiz-opt')[idx].classList.add('wrong');
+  document.getElementById('quiz-score').textContent=`Score : ${st.score}`;
+  if(st.diff==='chrono') setTimeout(nextQ,700);
+  else document.getElementById('quiz-next').style.display='block';
+}
+
+function nextQ(){st.idx++;renderQ();}
+
+function showResults(){
+  clearInterval(st.timer);
+  const qs=QUESTIONS[st.diff]; const total=qs.length;
+  const missed=qs.filter((_,i)=>!st.good.includes(i));
+  let html=`<div style="text-align:center;padding:16px 0">
+    <div style="width:80px;height:80px;border-radius:50%;background:var(--c-green-bg);border:3px solid var(--c-green);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-size:1.8rem;color:var(--c-green)">${st.score>=8?'🏆':'📖'}</div>
+    <h3 style="font-family:var(--f-display);font-size:1.6rem;font-weight:700;color:var(--c-ink);margin-bottom:8px">Score final : ${st.score}/${total}</h3>
+    <p style="color:var(--c-ink3);margin-bottom:24px">${st.score>=8?'Excellent ! Vous débloquez le jeu d\'identification !':st.score>=5?'Bon résultat ! Continuez à étudier la Parole.':'Continuez à lire la Bible, vous progresserez !'}</p>`;
+  if(missed.length){
+    html+=`<div style="text-align:left;margin-bottom:20px"><p style="font-size:.82rem;font-weight:700;color:var(--c-ink);margin-bottom:10px">Questions manquées :</p>`;
+    missed.forEach(q=>{html+=`<div style="background:var(--c-bg);border-radius:var(--r-sm);padding:12px 14px;margin-bottom:8px;border-left:3px solid var(--c-green)"><p style="font-size:.82rem;color:var(--c-ink2);margin-bottom:4px">${q.q}</p><p style="font-size:.78rem;color:var(--c-green);font-weight:600">✓ ${q.o[q.a]}</p></div>`;});
+    html+='</div>';
+  }
+  if(st.score>=8) html+=`<button class="btn btn--green" style="margin-bottom:10px;width:100%;justify-content:center" onclick="startIdent()"><i class="fas fa-trophy"></i> Jeu d'Identification</button>`;
+  html+=`<button class="btn btn--ghost" style="width:100%;justify-content:center" onclick="initQuiz('${st.diff}')"><i class="fas fa-redo"></i> Rejouer</button></div>`;
+  document.getElementById('quiz-q').innerHTML=html;
+  document.getElementById('quiz-opts').innerHTML='';
+  document.getElementById('quiz-next').style.display='none';
+  document.getElementById('quiz-timer-label').style.display='none';
+  document.getElementById('quiz-timer-bar').style.display='none';
+}
+
+// Identification game
+let identSt={};
+function startIdent(){
+  const item=IDENT[Math.floor(Math.random()*IDENT.length)];
+  identSt={item,hint:0,pts:4};
+  renderIdent();
+}
+function renderIdent(){
+  const {item,hint,pts}=identSt;
+  document.getElementById('quiz-q').innerHTML=`
+    <div style="margin-bottom:4px;font-size:.75rem;font-weight:700;color:var(--c-green);letter-spacing:.1em;text-transform:uppercase">Jeu d'Identification — ${item.type}</div>
+    <div style="font-family:var(--f-display);font-size:1.2rem;font-weight:700;color:var(--c-ink);margin-bottom:8px">Indice ${hint+1}/4 : <em style="font-style:italic;color:var(--c-ink3)">${item.hints[hint]}</em></div>
+    <div style="font-size:.82rem;color:var(--c-ink4)">Points disponibles : <strong style="color:var(--c-green)">${pts}</strong></div>`;
+  document.getElementById('quiz-opts').innerHTML=`
+    <div style="grid-column:1/-1;display:flex;gap:10px">
+      <input id="ident-in" class="form-control" placeholder="Votre réponse…" style="flex:1" autocomplete="off">
+      <button class="btn btn--green" onclick="checkIdent()">Valider</button>
+    </div>`;
+  document.getElementById('quiz-next').style.display='none';
+  const inp=document.getElementById('ident-in');
+  inp.focus();
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter')checkIdent();});
+}
+function checkIdent(){
+  const val=(document.getElementById('ident-in')?.value||'').trim().toLowerCase();
+  if(val===identSt.item.answer.toLowerCase()){
+    document.getElementById('quiz-q').innerHTML=`<div style="text-align:center"><div style="font-size:2.5rem;margin-bottom:12px">🎉</div><h3 style="font-family:var(--f-display);font-size:1.4rem;color:var(--c-ink);margin-bottom:8px">Bonne réponse !</h3><p style="color:var(--c-green);font-weight:700">${identSt.item.answer}</p></div>`;
+    document.getElementById('quiz-opts').innerHTML=`<div style="grid-column:1/-1"><button class="btn btn--green" style="width:100%;justify-content:center" onclick="initQuiz('${st.diff}')"><i class="fas fa-redo"></i> Rejouer le quiz</button></div>`;
+  } else {
+    identSt.pts--; identSt.hint++;
+    if(identSt.pts>0&&identSt.hint<identSt.item.hints.length) renderIdent();
+    else {
+      document.getElementById('quiz-q').innerHTML=`<div style="text-align:center"><div style="font-size:2.5rem;margin-bottom:12px">📖</div><h3 style="font-family:var(--f-display);font-size:1.4rem;color:var(--c-ink);margin-bottom:8px">La réponse était :</h3><p style="color:var(--c-green);font-weight:700;font-size:1.1rem">${identSt.item.answer}</p></div>`;
+      document.getElementById('quiz-opts').innerHTML=`<div style="grid-column:1/-1"><button class="btn btn--ghost" style="width:100%;justify-content:center" onclick="initQuiz('${st.diff}')"><i class="fas fa-redo"></i> Rejouer</button></div>`;
+    }
+  }
+}
+
+document.querySelectorAll('.diff-card').forEach(c=>c.addEventListener('click',()=>initQuiz(c.dataset.diff)));
+document.getElementById('quiz-next').addEventListener('click',nextQ);
+initQuiz('facile');
+</script>
+</body>
+</html>

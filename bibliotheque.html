@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Bibliothèque — Génies du Seigneur</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav class="nav solid" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><div class="nav-logo-mark">G</div>Génies<span> du Seigneur</span></a>
+    <div class="nav-links">
+      <a href="index.html">Accueil</a><a href="evenements.html">Évènements</a><a href="quiz.html">Quiz Biblique</a>
+      <a href="bibliotheque.html" class="active">Bibliothèque</a><a href="equipe.html">Équipe</a><a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <a href="don.html" class="nav-cta">Faire un don</a>
+      <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="nav-drawer" id="nav-drawer">
+  <a href="index.html">Accueil</a><a href="evenements.html">Évènements</a><a href="quiz.html">Quiz Biblique</a>
+  <a href="bibliotheque.html">Bibliothèque</a><a href="equipe.html">Équipe</a><a href="contact.html">Contact</a><a href="don.html">Faire un don</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('9.jpg')"></div>
+  <div class="page-hero-grad"></div>
+  <div class="container page-hero-content">
+    <div class="page-breadcrumb"><a href="index.html">Accueil</a><span class="sep">/</span><span>Bibliothèque</span></div>
+    <h1>Bibliothèque Chrétienne</h1>
+    <p>Livres, ebooks et ressources pour nourrir votre foi et approfondir la Parole de Dieu.</p>
+  </div>
+</section>
+
+<!-- FEATURED BOOK -->
+<section class="section">
+  <div class="container">
+    <div data-anim>
+      <span class="section-eyebrow">À la une</span>
+      <h2 class="section-title">Dernière publication</h2>
+    </div>
+    <div data-anim style="border-radius:var(--r-2xl);overflow:hidden;display:grid;grid-template-columns:280px 1fr;box-shadow:var(--sh-xl);border:1px solid var(--c-border);margin-bottom:80px">
+      <div style="overflow:hidden;background:var(--c-bg)">
+        <img src="11.jpg" alt="Dans les Lieux Élevés" style="width:100%;height:100%;object-fit:cover">
+      </div>
+      <div style="background:var(--c-surface);padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;justify-content:center">
+        <div style="display:inline-flex;align-items:center;gap:8px;background:var(--c-green-bg);border:1px solid rgba(45,106,79,.15);border-radius:var(--r-sm);padding:5px 12px;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--c-green);margin-bottom:18px;width:fit-content">
+          <i class="fas fa-star"></i> Nouvelle Publication
+        </div>
+        <h2 style="font-family:var(--f-display);font-size:clamp(1.5rem,3vw,2.2rem);font-weight:800;letter-spacing:-.03em;color:var(--c-ink);margin-bottom:12px;line-height:1.1">Dans les Lieux Élevés</h2>
+        <p style="font-size:.82rem;color:var(--c-green);font-weight:600;margin-bottom:12px">Génies du Seigneur de Togoudo</p>
+        <p style="color:var(--c-ink3);line-height:1.75;margin-bottom:24px;font-size:.92rem">Une méditation profonde sur l'épître aux Éphésiens 2:6 — notre position en Christ et ce que cela signifie pour notre vie quotidienne de foi. Un livre édifiant pour tout croyant désirant vivre pleinement sa position spirituelle.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button class="btn btn--green" onclick="showToast('Téléchargement bientôt disponible !','fa-book')"><i class="fas fa-download"></i> Télécharger gratuitement</button>
+          <a href="contact.html" class="btn btn--ghost"><i class="fas fa-envelope"></i> Commander en physique</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ALL BOOKS -->
+<section class="section section--tinted">
+  <div class="container">
+    <!-- Header + search -->
+    <div class="section-header--flex" data-anim>
+      <div>
+        <span class="section-eyebrow">Nos publications</span>
+        <h2 class="section-title" style="margin-bottom:0">Tous les livres</h2>
+      </div>
+      <div style="position:relative">
+        <input id="book-search" class="form-control" placeholder="Rechercher un livre…" style="padding-left:40px;width:240px">
+        <i class="fas fa-search" style="position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--c-ink4);font-size:.85rem"></i>
+      </div>
+    </div>
+
+    <!-- Category pills -->
+    <div class="pills" data-anim>
+      <button class="pill active" data-cat="all">Tous</button>
+      <button class="pill" data-cat="meditation">Méditation</button>
+      <button class="pill" data-cat="priere">Prière</button>
+      <button class="pill" data-cat="foi">Foi & Doctrine</button>
+      <button class="pill" data-cat="vie">Vie Chrétienne</button>
+    </div>
+
+    <div class="book-grid" id="book-grid" data-anim>
+
+      <div class="book-card" data-cat="meditation">
+        <div class="book-card-cover"><img src="1.jpg" alt="La Puissance de la Parole"></div>
+        <div class="book-card-body">
+          <div class="book-card-title">La Puissance de la Parole</div>
+          <div class="book-card-author">Génies du Seigneur</div>
+          <button class="btn btn--green btn--sm" style="width:100%;justify-content:center" onclick="showToast('Téléchargement bientôt disponible !','fa-book')"><i class="fas fa-download"></i> Télécharger</button>
+        </div>
+      </div>
+
+      <div class="book-card" data-cat="foi">
+        <div class="book-card-cover"><img src="2.jpg" alt="Vivre pour Christ"></div>
+        <div class="book-card-body">
+          <div class="book-card-title">Vivre pour Christ</div>
+          <div class="book-card-author">Génies du Seigneur</div>
+          <button class="btn btn--green btn--sm" style="width:100%;justify-content:center" onclick="showToast('Téléchargement bientôt disponible !','fa-book')"><i class="fas fa-download"></i> Télécharger</button>
+        </div>
+      </div>
+
+      <div class="book-card" data-cat="meditation">
+        <div class="book-card-cover"><img src="3.jpg" alt="Dans les Lieux Élevés"></div>
+        <div class="book-card-body">
+          <div class="book-card-title">Dans les Lieux Élevés</div>
+          <div class="book-card-author">Génies du Seigneur</div>
+          <button class="btn btn--green btn--sm" style="width:100%;justify-content:center" onclick="showToast('Téléchargement bientôt disponible !','fa-book')"><i class="fas fa-download"></i> Télécharger</button>
+        </div>
+      </div>
+
+      <div class="book-card" data-cat="foi">
+        <div class="book-card-cover"><img src="4.jpg" alt="Fondements de la Foi"></div>
+        <div class="book-card-body">
+          <div class="book-card-title">Fondements de la Foi</div>
+          <div class="book-card-author">Génies du Seigneur</div>
+          <button class="btn btn--green btn--sm" style="width:100%;justify-content:center" onclick="showToast('Téléchargement bientôt disponible !','fa-book')"><i class="fas fa-download"></i> Télécharger</button>
+        </div>
+      </div>
+
+      <div class="book-card" data-cat="priere">
+        <div class="book-card-cover"><img src="5.jpg" alt="Prières et Intercession"></div>
+        <div class="book-card-body">
+          <div class="book-card-title">Prières et Intercession</div>
+          <div class="book-card-author">Génies du Seigneur</div>
+          <button class="btn btn--green btn--sm" style="width:100%;justify-content:center" onclick="showToast('Téléchargement bientôt disponible !','fa-book')"><i class="fas fa-download"></i> Télécharger</button>
+        </div>
+      </div>
+
+      <div class="book-card" data-cat="vie">
+        <div class="book-card-cover"><img src="6.jpg" alt="L'Esprit Saint au Quotidien"></div>
+        <div class="book-card-body">
+          <div class="book-card-title">L'Esprit Saint au Quotidien</div>
+          <div class="book-card-author">Génies du Seigneur</div>
+          <button class="btn btn--green btn--sm" style="width:100%;justify-content:center" onclick="showToast('Téléchargement bientôt disponible !','fa-book')"><i class="fas fa-download"></i> Télécharger</button>
+        </div>
+      </div>
+
+      <div class="book-card" data-cat="vie">
+        <div class="book-card-cover"><img src="7.jpg" alt="Grâce et Vérité"></div>
+        <div class="book-card-body">
+          <div class="book-card-title">Grâce et Vérité</div>
+          <div class="book-card-author">Génies du Seigneur</div>
+          <button class="btn btn--green btn--sm" style="width:100%;justify-content:center" onclick="showToast('Téléchargement bientôt disponible !','fa-book')"><i class="fas fa-download"></i> Télécharger</button>
+        </div>
+      </div>
+
+      <div class="book-card" data-cat="priere">
+        <div class="book-card-cover"><img src="8.jpg" alt="La Vraie Adoration"></div>
+        <div class="book-card-body">
+          <div class="book-card-title">La Vraie Adoration</div>
+          <div class="book-card-author">Génies du Seigneur</div>
+          <button class="btn btn--green btn--sm" style="width:100%;justify-content:center" onclick="showToast('Téléchargement bientôt disponible !','fa-book')"><i class="fas fa-download"></i> Télécharger</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SUGGEST CTA -->
+<section class="section">
+  <div class="container">
+    <div style="background:var(--c-surface);border-radius:var(--r-2xl);padding:clamp(32px,5vw,64px);text-align:center;border:1px solid var(--c-border);box-shadow:var(--sh-md)" data-anim>
+      <div style="width:60px;height:60px;border-radius:var(--r-md);background:var(--c-green-bg);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-size:1.3rem;color:var(--c-green)"><i class="fas fa-lightbulb"></i></div>
+      <h3 style="font-family:var(--f-display);font-size:1.5rem;font-weight:700;color:var(--c-ink);margin-bottom:10px;letter-spacing:-.02em">Suggérer un livre</h3>
+      <p style="color:var(--c-ink3);max-width:400px;margin:0 auto 28px;line-height:1.7">Vous souhaitez qu'un livre chrétien soit ajouté à notre bibliothèque ? Contactez-nous et nous l'évaluerons.</p>
+      <a href="contact.html" class="btn btn--green"><i class="fas fa-paper-plane"></i> Nous contacter</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="footer-logo"><div class="footer-logo-mark">G</div>Génies<span> du Seigneur</span></div><p class="footer-about">Une équipe née en 2016 par la grâce divine, à Togoudo, Bénin.</p><div class="footer-socials"><a href="#" class="footer-social"><i class="fab fa-twitter"></i></a><a href="#" class="footer-social"><i class="fab fa-instagram"></i></a><a href="https://wa.me/2290161696000" class="footer-social"><i class="fab fa-whatsapp"></i></a></div></div>
+      <div class="footer-col"><h4>Navigation</h4><div class="footer-links"><a href="index.html">Accueil</a><a href="evenements.html">Évènements</a><a href="quiz.html">Quiz Biblique</a><a href="equipe.html">Équipe</a></div></div>
+      <div class="footer-col"><h4>Livres</h4><div class="footer-links"><a href="#">Méditation</a><a href="#">Prière</a><a href="#">Foi & Doctrine</a><a href="#">Vie Chrétienne</a></div></div>
+      <div class="footer-col"><h4>Contact</h4><div class="footer-links"><a href="contact.html">Nous écrire</a><a href="don.html">Faire un don</a><a href="https://wa.me/2290161696000">WhatsApp</a></div></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2016–2025 Génies du Seigneur de Togoudo.</p>
+      <p class="footer-verse">« Notre capacité vient de Dieu » — 2 Corinthiens 3:5</p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/2290161696000" class="wa-fab" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<button class="back-top" id="back-top"><i class="fas fa-chevron-up"></i></button>
+
+<script src="app.js"></script>
+<script>
+// Search
+document.getElementById('book-search').addEventListener('input', function(){
+  const v = this.value.toLowerCase();
+  document.querySelectorAll('.book-card').forEach(c=>{
+    c.style.display = c.querySelector('.book-card-title').textContent.toLowerCase().includes(v) ? '' : 'none';
+  });
+});
+// Filter
+document.querySelectorAll('[data-cat]').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('[data-cat]').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const f=btn.dataset.cat;
+    document.querySelectorAll('#book-grid .book-card').forEach(c=>{
+      c.style.display=(f==='all'||c.dataset.cat===f)?'':'none';
+    });
+  });
+});
+</script>
+</body>
+</html>

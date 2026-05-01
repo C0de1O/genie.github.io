@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Contact — Génies du Seigneur</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav class="nav solid" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><div class="nav-logo-mark">G</div>Génies<span> du Seigneur</span></a>
+    <div class="nav-links">
+      <a href="index.html">Accueil</a><a href="evenements.html">Évènements</a><a href="quiz.html">Quiz Biblique</a>
+      <a href="bibliotheque.html">Bibliothèque</a><a href="equipe.html">Équipe</a><a href="contact.html" class="active">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <a href="don.html" class="nav-cta">Faire un don</a>
+      <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="nav-drawer" id="nav-drawer">
+  <a href="index.html">Accueil</a><a href="evenements.html">Évènements</a><a href="quiz.html">Quiz Biblique</a>
+  <a href="bibliotheque.html">Bibliothèque</a><a href="equipe.html">Équipe</a><a href="contact.html">Contact</a><a href="don.html">Faire un don</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('10.jpg')"></div>
+  <div class="page-hero-grad"></div>
+  <div class="container page-hero-content">
+    <div class="page-breadcrumb"><a href="index.html">Accueil</a><span class="sep">/</span><span>Contact</span></div>
+    <h1>Nous Contacter</h1>
+    <p>Écrivez-nous, rejoignez-nous, ou simplement dites bonjour. Nous sommes à votre écoute.</p>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Info side -->
+      <div data-anim>
+        <span class="section-eyebrow">Informations</span>
+        <h2 class="section-title">Restons en <em>contact</em></h2>
+        <p style="color:var(--c-ink3);line-height:1.75;margin-bottom:28px">N'hésitez pas à nous écrire pour toute question, suggestion, ou pour rejoindre notre équipe. Nous répondons dans les meilleurs délais.</p>
+
+        <div style="margin-bottom:32px">
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div><h4>Adresse</h4><p>Togoudo, Cotonou — République du Bénin</p></div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fas fa-phone"></i></div>
+            <div><h4>Téléphone</h4><p>+229 01 61 69 60 00</p></div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fab fa-whatsapp"></i></div>
+            <div><h4>WhatsApp</h4><p><a href="https://wa.me/2290161696000" style="color:var(--c-green);font-weight:600">+229 01 61 69 60 00</a></p></div>
+          </div>
+      
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fab fa-youtube"></i></div>
+            <div><h4>YouTube</h4><p> <a href="https://youtube.com/@lesgeniesduseigneurdetogou4147?si=kG3x93pYmT7Iftqo">Génies du Seigneur de Togoudo </a> </p></div>
+          </div>
+        </div>
+
+        <!-- Map -->
+        <div style="border-radius:var(--r-lg);overflow:hidden;height:200px;border:1px solid var(--c-border);box-shadow:var(--sh-sm)">
+          <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=2.27%2C6.33%2C2.43%2C6.43&layer=mapnik&marker=6.38%2C2.35"
+            width="100%" height="100%" style="border:0" loading="lazy" title="Togoudo Bénin"></iframe>
+        </div>
+      </div>
+
+      <!-- Form side -->
+      <div data-anim data-anim-delay="2">
+        <div class="contact-form-card">
+          <h3 style="font-family:var(--f-display);font-size:1.4rem;font-weight:700;letter-spacing:-.02em;color:var(--c-ink);margin-bottom:6px">Envoyez-nous un message</h3>
+          <p style="color:var(--c-ink3);font-size:.85rem;margin-bottom:28px">Nous répondons généralement sous 24–48h.</p>
+
+          <div class="form-row">
+            <div class="form-group"><label>Prénom</label><input type="text" id="ct-prenom" class="form-control" placeholder="Jean"></div>
+            <div class="form-group"><label>Nom</label><input type="text" class="form-control" placeholder="Dupont"></div>
+          </div>
+          <div class="form-group"><label>E-mail</label><input type="email" class="form-control" placeholder="jean@exemple.com"></div>
+          <div class="form-group">
+            <label>Sujet</label>
+            <select class="form-control">
+              <option value="">— Choisir un sujet —</option>
+              <option>Rejoindre l'équipe</option>
+              <option>Participer à un évènement</option>
+              <option>Faire un don</option>
+              <option>Suggestion / Idée</option>
+              <option>Question biblique</option>
+              <option>Partenariat</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Message</label><textarea class="form-control" rows="5" placeholder="Votre message…"></textarea></div>
+          <button class="btn btn--green" style="width:100%;justify-content:center;padding:14px" onclick="submitContact()">
+            <i class="fas fa-paper-plane"></i> Envoyer le message
+          </button>
+
+          <p style="text-align:center;margin-top:18px;font-size:.82rem;color:var(--c-ink4)">
+            Ou écrivez-nous directement sur
+            <a href="https://wa.me/2290161696000" style="color:var(--c-green);font-weight:600" target="_blank">
+              <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FAQ STRIP -->
+<section class="section section--tinted">
+  <div class="container container--sm">
+    <div class="section-header" style="text-align:center" data-anim>
+      <span class="section-eyebrow">Questions fréquentes</span>
+      <h2 class="section-title">FAQ</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:12px" data-anim>
+      <details style="background:var(--c-surface);border-radius:var(--r-md);border:1px solid var(--c-border);padding:20px 24px;cursor:pointer">
+        <summary style="font-weight:600;color:var(--c-ink);font-size:.95rem;list-style:none;display:flex;justify-content:space-between;align-items:center">
+          Comment rejoindre les Génies du Seigneur ? <i class="fas fa-plus" style="color:var(--c-green);font-size:.8rem"></i>
+        </summary>
+        <p style="margin-top:12px;color:var(--c-ink3);font-size:.88rem;line-height:1.7">Contactez-nous via le formulaire ci-dessus ou sur WhatsApp. Nous évaluerons votre candidature et vous inviterons à une rencontre avec l'équipe.</p>
+      </details>
+      <details style="background:var(--c-surface);border-radius:var(--r-md);border:1px solid var(--c-border);padding:20px 24px;cursor:pointer">
+        <summary style="font-weight:600;color:var(--c-ink);font-size:.95rem;list-style:none;display:flex;justify-content:space-between;align-items:center">
+          Comment participer à un concours biblique ? <i class="fas fa-plus" style="color:var(--c-green);font-size:.8rem"></i>
+        </summary>
+        <p style="margin-top:12px;color:var(--c-ink3);font-size:.88rem;line-height:1.7">Consultez notre page Évènements pour les prochains concours et cliquez sur "Prendre rendez-vous" ou contactez-nous directement.</p>
+      </details>
+      <details style="background:var(--c-surface);border-radius:var(--r-md);border:1px solid var(--c-border);padding:20px 24px;cursor:pointer">
+        <summary style="font-weight:600;color:var(--c-ink);font-size:.95rem;list-style:none;display:flex;justify-content:space-between;align-items:center">
+          Comment faire un don ? <i class="fas fa-plus" style="color:var(--c-green);font-size:.8rem"></i>
+        </summary>
+        <p style="margin-top:12px;color:var(--c-ink3);font-size:.88rem;line-height:1.7">Rendez-vous sur notre page de don. Vous pouvez contribuer via MTN Mobile Money, Moov Money, virement bancaire ou don en nature.</p>
+      </details>
+      <details style="background:var(--c-surface);border-radius:var(--r-md);border:1px solid var(--c-border);padding:20px 24px;cursor:pointer">
+        <summary style="font-weight:600;color:var(--c-ink);font-size:.95rem;list-style:none;display:flex;justify-content:space-between;align-items:center">
+          Où se trouvent les Génies du Seigneur ? <i class="fas fa-plus" style="color:var(--c-green);font-size:.8rem"></i>
+        </summary>
+        <p style="margin-top:12px;color:var(--c-ink3);font-size:.88rem;line-height:1.7">Nous sommes basés à Togoudo, Cotonou, République du Bénin. Nos activités ont lieu principalement dans cette localité, mais nous accueillons des participants de tout le Bénin.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="footer-logo"><div class="footer-logo-mark">G</div>Génies<span> du Seigneur</span></div><p class="footer-about">Une équipe née en 2016 par la grâce divine, à Togoudo, Bénin.</p><div class="footer-socials"><a href="#" class="footer-social"><i class="fab fa-twitter"></i></a><a href="#" class="footer-social"><i class="fab fa-instagram"></i></a><a href="https://wa.me/2290161696000" class="footer-social"><i class="fab fa-whatsapp"></i></a></div></div>
+      <div class="footer-col"><h4>Navigation</h4><div class="footer-links"><a href="index.html">Accueil</a><a href="evenements.html">Évènements</a><a href="quiz.html">Quiz Biblique</a><a href="bibliotheque.html">Bibliothèque</a><a href="equipe.html">Équipe</a></div></div>
+      <div class="footer-col"><h4>Activités</h4><div class="footer-links"><a href="#">Concours Bibliques</a><a href="#">Films Chrétiens</a><a href="#">Enseignements</a><a href="#">Conférences</a></div></div>
+      <div class="footer-col"><h4>Contact</h4><div class="footer-links"><a href="contact.html">Nous écrire</a><a href="don.html">Faire un don</a><a href="https://wa.me/2290161696000">WhatsApp</a></div><p style="margin-top:16px;font-size:.8rem;color:rgba(255,255,255,.3);line-height:1.7"><i class="fas fa-map-marker-alt" style="color:rgba(116,198,157,.5);margin-right:6px"></i>Togoudo, Bénin<br><i class="fas fa-phone" style="color:rgba(116,198,157,.5);margin-right:6px"></i>+229 01 61 69 60 00</p></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2016–2025 Génies du Seigneur de Togoudo.</p>
+      <p class="footer-verse">« Notre capacité vient de Dieu » — 2 Corinthiens 3:5</p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/2290161696000" class="wa-fab" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<button class="back-top" id="back-top"><i class="fas fa-chevron-up"></i></button>
+<script src="app.js"></script>
+<script>
+function submitContact(){
+  const p=document.getElementById('ct-prenom').value.trim();
+  if(!p){showToast('Veuillez saisir votre prénom.','fa-exclamation-circle');return;}
+  showToast(`Merci ${p} ! Votre message a bien été envoyé.`,'fa-check-circle');
+}
+</script>
+</body>
+</html>

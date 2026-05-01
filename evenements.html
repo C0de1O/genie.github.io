@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Évènements — Génies du Seigneur</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav class="nav solid" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><div class="nav-logo-mark">G</div>Génies<span> du Seigneur</span></a>
+    <div class="nav-links">
+      <a href="index.html">Accueil</a>
+      <a href="evenements.html" class="active">Évènements</a>
+      <a href="quiz.html">Quiz Biblique</a>
+      <a href="bibliotheque.html">Bibliothèque</a>
+      <a href="equipe.html">Équipe</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <a href="don.html" class="nav-cta">Faire un don</a>
+      <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="nav-drawer" id="nav-drawer">
+  <a href="index.html">Accueil</a><a href="evenements.html">Évènements</a><a href="quiz.html">Quiz Biblique</a>
+  <a href="bibliotheque.html">Bibliothèque</a><a href="equipe.html">Équipe</a><a href="contact.html">Contact</a><a href="don.html">Faire un don</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('4.jpg')"></div>
+  <div class="page-hero-grad"></div>
+  <div class="container page-hero-content">
+    <div class="page-breadcrumb">
+      <a href="index.html">Accueil</a><span class="sep">/</span><span>Évènements</span>
+    </div>
+    <h1>Nos Évènements</h1>
+    <p>Concours, conférences, ateliers et célébrations spirituelles organisés pour la gloire de Dieu.</p>
+  </div>
+</section>
+
+<!-- FEATURED EVENT -->
+<section class="section">
+  <div class="container">
+    <div data-anim>
+      <span class="section-eyebrow">À la une</span>
+      <h2 class="section-title">Évènement phare</h2>
+    </div>
+    <div data-anim style="border-radius:var(--r-2xl);overflow:hidden;display:grid;grid-template-columns:1fr 1fr;box-shadow:var(--sh-xl);border:1px solid var(--c-border)">
+      <div style="aspect-ratio:4/3;overflow:hidden">
+        <img src="1.jpg" alt="Génie Biblique" style="width:100%;height:100%;object-fit:cover;transition:transform .6s ease" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform=''">
+      </div>
+      <div style="background:var(--c-surface);padding:clamp(32px,4vw,56px);display:flex;flex-direction:column;justify-content:center">
+        <div style="display:inline-flex;align-items:center;gap:8px;background:var(--c-green-bg);border:1px solid rgba(45,106,79,.15);border-radius:var(--r-sm);padding:5px 12px;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--c-green);margin-bottom:20px;width:fit-content">
+          <span style="width:6px;height:6px;border-radius:50%;background:var(--c-green);display:inline-block"></span> Concours Annuel
+        </div>
+        <h2 style="font-family:var(--f-display);font-size:clamp(1.6rem,3vw,2.4rem);font-weight:800;letter-spacing:-.03em;color:var(--c-ink);margin-bottom:14px;line-height:1.1">Génie Biblique<br>de Togoudo 2024</h2>
+        <p style="color:var(--c-ink3);line-height:1.75;margin-bottom:24px;font-size:.95rem">Notre grand concours annuel de génie biblique réunit des équipes passionnées qui s'affrontent sur la connaissance de la Parole de Dieu. Un évènement incontournable pour toute la communauté.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:16px;margin-bottom:28px">
+          <span style="display:flex;align-items:center;gap:7px;font-size:.82rem;color:var(--c-ink3)"><i class="fas fa-map-marker-alt" style="color:var(--c-green)"></i> Togoudo, Bénin</span>
+          <span style="display:flex;align-items:center;gap:7px;font-size:.82rem;color:var(--c-ink3)"><i class="fas fa-users" style="color:var(--c-green)"></i> Toutes équipes</span>
+          <span style="display:flex;align-items:center;gap:7px;font-size:.82rem;color:var(--c-ink3)"><i class="fas fa-calendar" style="color:var(--c-green)"></i> 2024</span>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button class="btn btn--green" onclick="openModal('modal-rdv')"><i class="fas fa-calendar-check"></i> Prendre rendez-vous</button>
+          <a href="https://wa.me/2290161696000" class="btn btn--ghost" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ALL EVENTS GRID -->
+<section class="section section--tinted">
+  <div class="container">
+    <div class="section-header--flex" data-anim>
+      <div>
+        <span class="section-eyebrow">Historique</span>
+        <h2 class="section-title" style="margin-bottom:0">Toutes nos rencontres</h2>
+      </div>
+      <!-- Filter pills -->
+      <div class="pills" style="margin-bottom:0">
+        <button class="pill active" data-filter="all">Tous</button>
+        <button class="pill" data-filter="concours">Concours</button>
+        <button class="pill" data-filter="conference">Conférences</button>
+        <button class="pill" data-filter="atelier">Ateliers</button>
+      </div>
+    </div>
+
+    <div class="ev-grid" id="ev-grid">
+
+      <div class="ev-card" data-cat="concours" data-anim data-anim-delay="1">
+        <div class="ev-card-img">
+          <img src="2.jpg" alt="Génie Biblique 2024">
+          <span class="ev-year">2024</span><span class="ev-type">Concours</span>
+        </div>
+        <div class="ev-card-body">
+          <h3>Génie Biblique Annuel</h3>
+          <p>Compétition intense de génie biblique réunissant des équipes passionnées par la Parole de Dieu.</p>
+          <div class="ev-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Togoudo</span>
+            <span><i class="fas fa-users"></i> Toutes équipes</span>
+          </div>
+          <button class="btn btn--green btn--sm" style="margin-top:16px;width:100%;justify-content:center" onclick="openModal('modal-rdv')"><i class="fas fa-calendar-check"></i> Prendre rendez-vous</button>
+        </div>
+      </div>
+
+      <div class="ev-card" data-cat="conference" data-anim data-anim-delay="2">
+        <div class="ev-card-img">
+          <img src="3.jpg" alt="Conférence 2023">
+          <span class="ev-year">2023</span><span class="ev-type">Conférence</span>
+        </div>
+        <div class="ev-card-body">
+          <h3>Conférence sur la Foi</h3>
+          <p>Journée d'enseignement approfondi sur les fondements de la foi chrétienne et la vie en Christ.</p>
+          <div class="ev-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Togoudo</span>
+            <span><i class="fas fa-microphone"></i> Orateurs invités</span>
+          </div>
+          <button class="btn btn--green btn--sm" style="margin-top:16px;width:100%;justify-content:center" onclick="openModal('modal-rdv')"><i class="fas fa-calendar-check"></i> Prendre rendez-vous</button>
+        </div>
+      </div>
+
+      <div class="ev-card" data-cat="atelier" data-anim data-anim-delay="3">
+        <div class="ev-card-img">
+          <img src="5.jpg" alt="Atelier 2023">
+          <span class="ev-year">2023</span><span class="ev-type">Atelier</span>
+        </div>
+        <div class="ev-card-body">
+          <h3>Atelier d'Écriture Chrétienne</h3>
+          <p>Initiation à l'écriture de textes chrétiens — témoignages, prédications et articles bibliques.</p>
+          <div class="ev-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Togoudo</span>
+            <span><i class="fas fa-pen"></i> Pratique</span>
+          </div>
+          <button class="btn btn--green btn--sm" style="margin-top:16px;width:100%;justify-content:center" onclick="openModal('modal-rdv')"><i class="fas fa-calendar-check"></i> Prendre rendez-vous</button>
+        </div>
+      </div>
+
+      <div class="ev-card" data-cat="concours" data-anim data-anim-delay="1">
+        <div class="ev-card-img">
+          <img src="8.jpg" alt="Film 2022">
+          <span class="ev-year">2022</span><span class="ev-type">Production</span>
+        </div>
+        <div class="ev-card-body">
+          <h3>Projection de Film Chrétien</h3>
+          <p>Présentation de notre première production audiovisuelle devant un public de fidèles enthousiastes.</p>
+          <div class="ev-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Togoudo</span>
+            <span><i class="fas fa-film"></i> Projection</span>
+          </div>
+          <button class="btn btn--green btn--sm" style="margin-top:16px;width:100%;justify-content:center" onclick="openModal('modal-rdv')"><i class="fas fa-calendar-check"></i> Prendre rendez-vous</button>
+        </div>
+      </div>
+
+      <div class="ev-card" data-cat="conference" data-anim data-anim-delay="2">
+        <div class="ev-card-img">
+          <img src="9.jpg" alt="Enseignement 2022">
+          <span class="ev-year">2022</span><span class="ev-type">Enseignement</span>
+        </div>
+        <div class="ev-card-body">
+          <h3>Séance d'Enseignement Biblique</h3>
+          <p>Étude approfondie de l'épître aux Éphésiens avec application pratique au quotidien chrétien.</p>
+          <div class="ev-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Togoudo</span>
+            <span><i class="fas fa-book-open"></i> Éphésiens</span>
+          </div>
+          <button class="btn btn--green btn--sm" style="margin-top:16px;width:100%;justify-content:center" onclick="openModal('modal-rdv')"><i class="fas fa-calendar-check"></i> Prendre rendez-vous</button>
+        </div>
+      </div>
+
+      <div class="ev-card" data-cat="atelier" data-anim data-anim-delay="3">
+        <div class="ev-card-img">
+          <img src="10.jpg" alt="Enquête 2021">
+          <span class="ev-year">2021</span><span class="ev-type">Enquête</span>
+        </div>
+        <div class="ev-card-body">
+          <h3>Enquête Spirituelle Collective</h3>
+          <p>Investigation biblique collective pour explorer les vérités profondes de l'Écriture Sainte.</p>
+          <div class="ev-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Togoudo</span>
+            <span><i class="fas fa-search"></i> Investigation</span>
+          </div>
+          <button class="btn btn--green btn--sm" style="margin-top:16px;width:100%;justify-content:center" onclick="openModal('modal-rdv')"><i class="fas fa-calendar-check"></i> Prendre rendez-vous</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section--sm section--green">
+  <div class="container" style="text-align:center">
+    <h2 style="font-family:var(--f-display);font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;color:white;margin-bottom:10px;letter-spacing:-.03em" data-anim>Vous souhaitez organiser un évènement avec nous&nbsp;?</h2>
+    <p style="color:rgba(255,255,255,.6);margin-bottom:28px;font-size:.95rem" data-anim>Contactez-nous et construisons quelque chose de beau pour la gloire de Dieu.</p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap" data-anim>
+      <a href="contact.html" class="btn btn--white">Nous contacter</a>
+      <a href="https://wa.me/2290161696000" class="btn" style="border:1.5px solid rgba(255,255,255,.3);color:white;background:transparent" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><div class="footer-logo-mark">G</div>Génies<span> du Seigneur</span></div>
+        <p class="footer-about">Une équipe née en 2016 par la grâce divine, engagée à vivre et transmettre la Parole de Dieu à Togoudo, Bénin.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="footer-social"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="footer-social"><i class="fab fa-youtube"></i></a>
+          <a href="https://wa.me/2290161696000" class="footer-social"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Navigation</h4><div class="footer-links"><a href="index.html">Accueil</a><a href="evenements.html">Évènements</a><a href="quiz.html">Quiz Biblique</a><a href="bibliotheque.html">Bibliothèque</a><a href="equipe.html">Équipe</a></div></div>
+      <div class="footer-col"><h4>Activités</h4><div class="footer-links"><a href="#">Concours Bibliques</a><a href="#">Films Chrétiens</a><a href="#">Enseignements</a><a href="#">Conférences</a></div></div>
+      <div class="footer-col"><h4>Contact</h4><div class="footer-links"><a href="contact.html">Nous écrire</a><a href="don.html">Faire un don</a><a href="https://wa.me/2290161696000">WhatsApp</a></div><p style="margin-top:16px;font-size:.8rem;color:rgba(255,255,255,.3);line-height:1.7"><i class="fas fa-map-marker-alt" style="color:rgba(116,198,157,.5);margin-right:6px"></i>Togoudo, Bénin<br><i class="fas fa-phone" style="color:rgba(116,198,157,.5);margin-right:6px"></i>+229 01 61 69 60 00</p></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2016–2025 Génies du Seigneur de Togoudo. Tous droits réservés.</p>
+      <p class="footer-verse">« Notre capacité vient de Dieu » — 2 Corinthiens 3:5</p>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-bg" id="modal-rdv">
+  <div class="modal">
+    <button class="modal-close" data-close><i class="fas fa-times"></i></button>
+    <h3><i class="fas fa-calendar-check" style="color:var(--c-green);margin-right:10px"></i>Prendre rendez-vous</h3>
+    <div class="form-row">
+      <div class="form-group"><label>Prénom</label><input type="text" id="rdv-p" class="form-control" placeholder="Votre prénom"></div>
+      <div class="form-group"><label>Nom</label><input type="text" class="form-control" placeholder="Votre nom"></div>
+    </div>
+    <div class="form-group"><label>Téléphone</label><input type="tel" class="form-control" placeholder="+229 XX XX XX XX"></div>
+    <div class="form-group"><label>Message</label><textarea class="form-control" rows="3" placeholder="Votre demande…"></textarea></div>
+    <button class="btn btn--green" style="width:100%;justify-content:center" onclick="submitRdv()"><i class="fas fa-paper-plane"></i> Envoyer la demande</button>
+  </div>
+</div>
+
+<a href="https://wa.me/2290161696000" class="wa-fab" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<button class="back-top" id="back-top"><i class="fas fa-chevron-up"></i></button>
+
+<script src="app.js"></script>
+<script>
+// Filter
+document.querySelectorAll('[data-filter]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('[data-filter]').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const f = btn.dataset.filter;
+    document.querySelectorAll('#ev-grid .ev-card').forEach(card => {
+      card.style.display = (f === 'all' || card.dataset.cat === f) ? '' : 'none';
+    });
+  });
+});
+function submitRdv() {
+  const p = document.getElementById('rdv-p').value.trim();
+  if (!p) { showToast('Veuillez saisir votre prénom.','fa-exclamation-circle'); return; }
+  closeModal('modal-rdv');
+  showToast('Demande envoyée ! Nous vous contacterons bientôt.','fa-check-circle');
+}
+</script>
+</body>
+</html>
